@@ -6,7 +6,7 @@
 
   <meta name="description" content="飞天鼠鼠大王の小破站">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="友情链接 - 飞天鼠鼠大王の小破站">
+  <meta property="og:title" content="友情链接（顺序为随机排列） - 飞天鼠鼠大王の小破站">
   <meta property="og:description" content="飞天鼠鼠大王の小破站">
   <meta property="og:url" content="https://www.umr2333.com/links/index.html">
   <meta property="og:site_name" content="飞天鼠鼠大王の小破站">
@@ -14,21 +14,21 @@
   
     <meta property="og:image" content="https://www.umr2333.com/img/avatar.jpg">
     <meta property="og:image:secure_url" content="https://www.umr2333.com/img/avatar.jpg">
-    <meta property="og:image:alt" content="友情链接 - 飞天鼠鼠大王の小破站">
+    <meta property="og:image:alt" content="友情链接（顺序为随机排列） - 飞天鼠鼠大王の小破站">
   
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="友情链接 - 飞天鼠鼠大王の小破站">
+  <meta name="twitter:title" content="友情链接（顺序为随机排列） - 飞天鼠鼠大王の小破站">
   <meta name="twitter:description" content="飞天鼠鼠大王の小破站">
   
     <meta name="twitter:image" content="https://www.umr2333.com/img/avatar.jpg">
-    <meta name="twitter:image:alt" content="友情链接 - 飞天鼠鼠大王の小破站">
+    <meta name="twitter:image:alt" content="友情链接（顺序为随机排列） - 飞天鼠鼠大王の小破站">
   
 
   <!-- 引入 Pjax 库 -->
   <script src="https://cdn.jsdelivr.net/npm/pjax/pjax.min.js"></script>
 
   
-  <title>友情链接 - 飞天鼠鼠大王の小破站</title>
+  <title>友情链接（顺序为随机排列） - 飞天鼠鼠大王の小破站</title>
   
   <link rel="icon" type="image/png" href="/img/favicon.png">
   
@@ -445,6 +445,63 @@
     margin-top: 0 !important;
   }
 
+  /* 已失效友链折叠区 */
+
+  .links-expired-card {
+    margin-top: 16px;
+    padding: 0 !important;
+    overflow: hidden;
+  }
+
+  .links-expired-summary {
+    list-style: none;
+    cursor: pointer;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: 600;
+    user-select: none;
+  }
+
+  .links-expired-summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .links-expired-chevron {
+    transition: transform 0.25s ease;
+  }
+
+  details[open] .links-expired-chevron {
+    transform: rotate(180deg);
+  }
+
+  .links-expired-body {
+    padding: 0 20px 18px;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+  }
+
+  .links-expired-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    font-size: 0.9rem;
+  }
+
+  .links-expired-table th,
+  .links-expired-table td {
+    padding: 10px 8px;
+    text-align: left;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    word-break: break-word;
+  }
+
+  .links-expired-table th {
+    color: #666;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
   /* 页面关闭提示 */
 
   .links-closed-card {
@@ -485,14 +542,18 @@
     background: rgba(48, 53, 64, 0.98) !important;
   }
 
-  html.dark .links-wrapper .link-desc-text {
+  html.dark .links-wrapper .link-desc-text,
+  html.dark .links-expired-table th {
     color: #b7c0d0 !important;
   }
 
-  html.dark .links-wrapper .link-name {
-    color: #e0e6f0 !important;
+  html.dark .links-expired-body,
+  html.dark .links-expired-table th,
+  html.dark .links-expired-table td {
+    border-color: rgba(255, 255, 255, 0.08);
   }
 
+  html.dark .links-wrapper .link-name,
   html.dark .links-wrapper .links-page-title {
     color: #e0e6f0 !important;
   }
@@ -516,7 +577,8 @@
     color: #e0e6f0;
   }
 
-  html.dark .links-wrapper .links-content-card a {
+  html.dark .links-wrapper .links-content-card a,
+  html.dark .links-expired-table td a {
     color: #9dc5ff;
   }
 
@@ -575,7 +637,7 @@
               
             
 
-            <span>友情链接</span>
+            <span>友情链接（顺序为随机排列）</span>
           </div>
         </div>
 
@@ -585,6 +647,72 @@
           <div class="mdui-row-xs-1 mdui-row-sm-2 mdui-row-md-3"
                style="margin-left: -6px; margin-right: -6px;">
 
+            
+              
+
+              <div class="mdui-col" style="padding: 6px;">
+                <a href="https://akarin.moe/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="link-card-item">
+
+                  <!-- 站点头像 -->
+                  <div style="flex-shrink: 0; margin-right: 12px; display: flex; align-items: center;">
+                    <img src="https://akarin.moe/images/avatar.png"
+                         alt="阿卡林服务器"
+                         class="link-avatar"
+                         loading="lazy"
+                         onerror="this.onerror=null;this.src='/img/user_avatar.jpg';">
+                  </div>
+
+                  <!-- 站点信息 -->
+                  <div style="overflow: hidden; flex-grow: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center;">
+
+                    <div class="link-name"
+                         style="font-weight: bold; font-size: 1.02rem; color: #222; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 4px;">
+                      阿卡林服务器
+                    </div>
+
+                    <div class="link-desc-container">
+                      <span class="link-desc-text">阿卡林服务器博客本体。</span>
+                    </div>
+
+                  </div>
+                </a>
+              </div>
+            
+              
+
+              <div class="mdui-col" style="padding: 6px;">
+                <a href="https://blog.ning.moe/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="link-card-item">
+
+                  <!-- 站点头像 -->
+                  <div style="flex-shrink: 0; margin-right: 12px; display: flex; align-items: center;">
+                    <img src="https://blog.ning.moe/upload/72d4e506-d053-4f89-9e83-b62f1acba5de.png"
+                         alt="某科学的贝壳"
+                         class="link-avatar"
+                         loading="lazy"
+                         onerror="this.onerror=null;this.src='/img/user_avatar.jpg';">
+                  </div>
+
+                  <!-- 站点信息 -->
+                  <div style="overflow: hidden; flex-grow: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center;">
+
+                    <div class="link-name"
+                         style="font-weight: bold; font-size: 1.02rem; color: #222; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 4px;">
+                      某科学的贝壳
+                    </div>
+
+                    <div class="link-desc-container">
+                      <span class="link-desc-text">Get busy living or get busy dying.</span>
+                    </div>
+
+                  </div>
+                </a>
+              </div>
             
               
 
@@ -652,128 +780,158 @@
                 </a>
               </div>
             
-              
-
-              <div class="mdui-col" style="padding: 6px;">
-                <a href="https://shengcv.xyz/"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="link-card-item">
-
-                  <!-- 站点头像 -->
-                  <div style="flex-shrink: 0; margin-right: 12px; display: flex; align-items: center;">
-                    <img src="https://cdn.jsdelivr.net/gh/Shengcv/ShengcvCDN@1.0/shengcvcs.jpg"
-                         alt="御树树的小窝"
-                         class="link-avatar"
-                         loading="lazy"
-                         onerror="this.onerror=null;this.src='/img/user_avatar.jpg';">
-                  </div>
-
-                  <!-- 站点信息 -->
-                  <div style="overflow: hidden; flex-grow: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center;">
-
-                    <div class="link-name"
-                         style="font-weight: bold; font-size: 1.02rem; color: #222; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 4px;">
-                      御树树的小窝
-                    </div>
-
-                    <div class="link-desc-container">
-                      <span class="link-desc-text">一个记录我学习和成长的地方.</span>
-                    </div>
-
-                  </div>
-                </a>
-              </div>
-            
-              
-
-              <div class="mdui-col" style="padding: 6px;">
-                <a href="https://blog.ning.moe/"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="link-card-item">
-
-                  <!-- 站点头像 -->
-                  <div style="flex-shrink: 0; margin-right: 12px; display: flex; align-items: center;">
-                    <img src="https://blog.ning.moe/upload/72d4e506-d053-4f89-9e83-b62f1acba5de.png"
-                         alt="某科学的贝壳"
-                         class="link-avatar"
-                         loading="lazy"
-                         onerror="this.onerror=null;this.src='/img/user_avatar.jpg';">
-                  </div>
-
-                  <!-- 站点信息 -->
-                  <div style="overflow: hidden; flex-grow: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center;">
-
-                    <div class="link-name"
-                         style="font-weight: bold; font-size: 1.02rem; color: #222; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 4px;">
-                      某科学的贝壳
-                    </div>
-
-                    <div class="link-desc-container">
-                      <span class="link-desc-text">Get busy living or get busy dying.</span>
-                    </div>
-
-                  </div>
-                </a>
-              </div>
-            
-              
-
-              <div class="mdui-col" style="padding: 6px;">
-                <a href="https://akarin.moe/"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="link-card-item">
-
-                  <!-- 站点头像 -->
-                  <div style="flex-shrink: 0; margin-right: 12px; display: flex; align-items: center;">
-                    <img src="https://akarin.moe/images/avatar.png"
-                         alt="阿卡林服务器"
-                         class="link-avatar"
-                         loading="lazy"
-                         onerror="this.onerror=null;this.src='/img/user_avatar.jpg';">
-                  </div>
-
-                  <!-- 站点信息 -->
-                  <div style="overflow: hidden; flex-grow: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center;">
-
-                    <div class="link-name"
-                         style="font-weight: bold; font-size: 1.02rem; color: #222; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 4px;">
-                      阿卡林服务器
-                    </div>
-
-                    <div class="link-desc-container">
-                      <span class="link-desc-text">阿卡林服务器博客本体。</span>
-                    </div>
-
-                  </div>
-                </a>
-              </div>
-            
 
           </div>
 
         
 
-        <!-- 页面正文 -->
+        <!-- 页面正文（申请友链要求等） -->
         
           <div class="custom-card links-content-card mdui-typo"
                style="margin-top: 16px;">
             <h3 id="申请友链要求"><a href="#申请友链要求" class="headerlink" title="申请友链要求"></a>申请友链要求</h3><ul>
-<li><p>站点稳定运行且内容健康。</p>
+<li><p>站点稳定运行且内容健康[1]。</p>
 </li>
 <li><p>请先在贵站添加本站链接。</p>
 </li>
-<li><p>本站将不定时抽查友情链接情况，如无法访问或将本站友链撤下本站有权在不通知的情况下移除贵站友链</p>
+<li><p>本站将不定时抽查友情链接情况，如出现无法访问、将本站友链撤下、发布非法[2]内容等情况本站有权在不通知的情况下移除贵站友链</p>
 </li>
-<li><p>申请请发 <a href="mailto:admin@example.com">admin@umr2333.com</a> 或评论区</p>
+<li><p>主要接受个人博客类网站申请，不接受以下申请：内容不健康[1]、非法内容[2]、空白页面、商业网站、直接挂靠在WordPress.com的</p>
+</li>
+<li><p>申请请发 <a href="mailto:admin@umr2333.com">admin@umr2333.com</a> 或评论区，建议优先发评论区。看到的话将会在24小时内处理申请，如果发邮件进垃圾邮件没看到可能会久一点</p>
 </li>
 <li><p>申请格式</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">- name: 飞天鼠鼠大王の小破站</span><br><span class="line">      <span class="built_in">link</span>: https://www.umr2333.com/</span><br><span class="line">      avatar: https://www.umr2333.com/img/avatar.jpg</span><br><span class="line">      descr: 𝓐𝓵𝓵 𝓽𝓱𝓮 𝓪𝓬𝓬𝓲𝓭𝓮𝓷𝓽𝓼 𝓲𝓷 𝓵𝓲𝓯𝓮 𝓪𝓻𝓮 𝓪𝓬𝓽𝓾𝓪𝓵𝓵𝔂 𝓹𝓻𝓮𝓭𝓮𝓼𝓽𝓲𝓷𝓮𝓭.</span><br></pre></td></tr></table></figure></li>
 </ul>
+<p>[1]内容健康指不包含以下内容：挂人辱骂、涉及灰黑产、色情内容、政治敏感、大量广告、群体对立、民族仇恨、宣扬暴力等不合适的内容</p>
+<p>[2]此处的法为中华人民共和国的相关法律</p>
+<p>失效友链站长请自行联系本人更新</p>
+<p>由于网站多次升级搬迁数据可能有丢失</p>
 
           </div>
+        
+
+        <!-- 已失效友链（默认折叠） -->
+        
+          <details class="custom-card links-expired-card">
+            <summary class="links-expired-summary">
+              <span>已失效友链（7）</span>
+              <i class="mdui-icon material-icons links-expired-chevron">expand_more</i>
+            </summary>
+            <div class="links-expired-body" style="overflow-x: auto;">
+              <table class="links-expired-table">
+                <thead>
+                  <tr>
+                    <th>名字</th>
+                    <th>网址</th>
+                    <th>删除日期</th>
+                    <th>删除原因</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  
+                    <tr>
+                      <td>SnowNekoのBlog</td>
+                      <td>
+                        
+                          <a href="https://www.snowneko.com/" target="_blank" rel="noopener noreferrer">https://www.snowneko.com/</a>
+                        
+                      </td>
+                      
+<td style="white-space: nowrap;">
+  -
+</td>
+                      <td>404</td>
+                    </tr>
+                  
+                    <tr>
+                      <td>御树树的小窝</td>
+                      <td>
+                        
+                          <a href="https://shengcv.xyz/" target="_blank" rel="noopener noreferrer">https://shengcv.xyz/</a>
+                        
+                      </td>
+                      
+<td style="white-space: nowrap;">
+  2026-12-26
+</td>
+                      <td>404</td>
+                    </tr>
+                  
+                    <tr>
+                      <td>草方块</td>
+                      <td>
+                        
+                          <a href="https://lab.gb0.dev" target="_blank" rel="noopener noreferrer">https://lab.gb0.dev</a>
+                        
+                      </td>
+                      
+<td style="white-space: nowrap;">
+  -
+</td>
+                      <td>本站友链被移除</td>
+                    </tr>
+                  
+                    <tr>
+                      <td>momo173</td>
+                      <td>
+                        
+                          <a href="https://www.momo173.cc/" target="_blank" rel="noopener noreferrer">https://www.momo173.cc/</a>
+                        
+                      </td>
+                      
+<td style="white-space: nowrap;">
+  -
+</td>
+                      <td>本站友链被移除</td>
+                    </tr>
+                  
+                    <tr>
+                      <td>Niconeiko</td>
+                      <td>
+                        
+                          <a href="https://mxpkx.com/" target="_blank" rel="noopener noreferrer">https://mxpkx.com/</a>
+                        
+                      </td>
+                      
+<td style="white-space: nowrap;">
+  -
+</td>
+                      <td>本站友链被移除</td>
+                    </tr>
+                  
+                    <tr>
+                      <td>巴颜喀拉</td>
+                      <td>
+                        
+                          <a href="http://v.dingbaizhong.cn/" target="_blank" rel="noopener noreferrer">http://v.dingbaizhong.cn/</a>
+                        
+                      </td>
+                      
+<td style="white-space: nowrap;">
+  -
+</td>
+                      <td>404</td>
+                    </tr>
+                  
+                    <tr>
+                      <td>Sanqian&#39;s Blog</td>
+                      <td>
+                        
+                          <a href="https://blog.sanqian.me/" target="_blank" rel="noopener noreferrer">https://blog.sanqian.me/</a>
+                        
+                      </td>
+                      
+<td style="white-space: nowrap;">
+  -
+</td>
+                      <td>404</td>
+                    </tr>
+                  
+                </tbody>
+              </table>
+            </div>
+          </details>
         
 
         <!-- Waline 评论区 -->
